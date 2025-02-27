@@ -27,3 +27,4 @@ Pull requests are welcome. For major changes, please open an issue first.
 ## License
 
 [MIT](LICENSE)
+# Updated: 2025-10-07 02:20 - Adds support for multiple input formats
